@@ -1,0 +1,93 @@
+@charset "utf-8";
+
+/* Configurações globais */
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Cabeçalho */
+
+header {
+    text-align: center;
+    padding: 30px;
+    background-color: #BAACBD;
+    font-size: 25px;
+}
+
+/* Conteúdo */
+
+/* Formulário */
+section#formulario {
+    background-color: #C9C5CB;
+    width: 100%;
+    padding: 30px;
+    text-align: center;
+}
+
+section#formulario form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+section#formulario input {
+    padding: 8px;
+    width: 300px;
+}
+
+input#btn-add {
+    cursor: pointer;
+}
+
+/* Tarefas */
+
+section#tarefas {
+    background-color: #D7D9D7;
+    padding: 20px;
+}
+
+section#tarefas h2 {
+    margin-bottom: 5px;
+}
+
+section#tarefas P {
+    margin-bottom: 10px;
+}
+
+section#tarefas input {
+    transform: scale(1.5);
+    margin-right: 10px;
+}
+
+section#tarefas li {
+    padding: 5px;
+    border-bottom: 2px solid black;
+    font-size: 20px;
+}
+
+section#tarefas li:hover {
+    background-color: #a6a7a6;
+}
+
+section#tarefas li, section#tarefas input {
+    cursor: pointer;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+}
+
+.linha-tarefa {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.linha-tarefa .btn-remover {
+    margin-left: auto;
+}

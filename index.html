@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>Lista de tarefas</h1></header>
+    <section id="formulario">
+        <h2>⬇️Adicione Tarefas⬇️</h2>
+        <form action="">
+            <input type="text" placeholder="Nome da tarefa" id="nomeTarefa" required>
+            <input type="submit" value="Adicionar" id="btn-add">
+        </form>
+    </section>
+    <section id="tarefas">
+        <div class="container">
+            <h2>Tarefas</h2>
+            <p>Clique para completa-las</p>
+            <ul type = 'none'></ul>
+        </div>
+    </section>
+    <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
